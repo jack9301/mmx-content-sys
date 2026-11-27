@@ -22,6 +22,7 @@ export const articleCategoryMap: Record<string, ArticleCategory> = {
   'fatigue-weakness-erectile-dysfunction': 'symptoms',
   'cpps-inflammation-sitting-pain': 'symptoms',
   'blood-in-urine-colour-symptoms': 'symptoms',
+  'blood-in-semen-haematospermia': 'symptoms',
 
   // Causes & Risk
   'prostate-cancer-risk-factors': 'causes-risk',
