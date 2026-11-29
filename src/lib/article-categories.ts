@@ -21,6 +21,7 @@ export const articleCategoryMap: Record<string, ArticleCategory> = {
   'prostatitis-whole-body-effects': 'symptoms',
   'fatigue-weakness-erectile-dysfunction': 'symptoms',
   'cpps-inflammation-sitting-pain': 'symptoms',
+  'one-pelvis-three-problems-inflammation-enlargement-sitting-pain': 'symptoms',
   'blood-in-urine-colour-symptoms': 'symptoms',
   'blood-in-semen-haematospermia': 'symptoms',
 
